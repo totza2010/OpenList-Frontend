@@ -1248,12 +1248,12 @@
     "hash_enabled-tips": "Send a BLAKE3 checksum with each part so the server verifies it. Costs one extra read of each part.",
     "root_folder_path": "Root folder path",
     "share_expire": "Share expire",
-    "share_expire-tips": "Lifetime of the generated share link, in hours.",
+    "share_expire-tips": "Only used when Use share link is on. How long each generated TelDrive link stays usable, in hours. This is not the expiry you set when sharing in OpenList; it only bounds how long a link that leaks keeps working. Raise it if long downloads are cut off.",
     "upload_concurrency": "Upload concurrency",
     "upload_concurrency-tips": "Number of parts uploaded in parallel (max 16). Each one is buffered, so this multiplies chunk size.",
     "url": "Url",
     "use_share_link": "Use share link",
-    "use_share_link-tips": "Create a public share link when getting link to support 302. If disabled, you need to enable web proxy."
+    "use_share_link-tips": "Serve downloads as a direct 302 to TelDrive instead of streaming them through OpenList. Requires web proxy to be off. Note that OpenList can no longer count or revoke accesses once a direct link has been handed out."
   },
   "Terabox": {
     "cookie": "Cookie",
